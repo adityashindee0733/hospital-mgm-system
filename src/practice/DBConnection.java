@@ -11,7 +11,7 @@ public class DBConnection {
             con = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/hospital",
                 "root",
-                "Aditya@22"
+                "your_password"
             );
 
             System.out.println("MySQL Connected Successfully");
